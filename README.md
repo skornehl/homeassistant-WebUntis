@@ -1,6 +1,6 @@
-# WebUntis
+# Home Assistant Untis
 
-### Custom component to access Web Untis data in Home Assistant
+### Inofficial custom component to access Untis data in Home Assistant
 
 [![HACS Badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/custom-components/hacs)
 ![Version](https://img.shields.io/github/v/release/JonasJoKuJonas/homeassistant-WebUntis)
@@ -24,6 +24,7 @@
 | **Fetch Lessons Service** | Request lessons for a specific date range. | [`webuntis.get_timetable`](docs/ENTITIES_AND_SERVICES.md#-webuntisget_timetable) |
 | **Count Lessons Service** | Count lessons by subject within a given date range. | [`webuntis.count_lessons`](docs/ENTITIES_AND_SERVICES.md#-webuntiscount_lessons) |
 | **Homework List & Dashboard Card** | Structured homework sensor plus a ready-made card that mirrors the WebUntis "Hausaufgaben" page, incl. print button. | [WebUntis Homework Card](docs/WEBUNTIS_HOMEWORK_CARD.md) |
+| **Messages** | Sensor with the unread WebUntis messages ("Mitteilungen"), an event and an optional notification for new messages. Opt-in. | [Entities & Services](docs/ENTITIES_AND_SERVICES.md#sensorname_messages) |
 
 
 ---
@@ -87,4 +88,4 @@ I’m a 19-year-old software developer from Germany, creating projects like this
 
 
 ## Disclaimer
-This project is not affiliated with WebUntis or Untis GmbH. It is an independent integration developed by hobby developers. All trademarks and logos belong to their respective owners. Use this integration at your own risk. The developer is not responsible for any issues or damages that may arise from using this integration.
+This project is not affiliated with WebUntis or Untis GmbH. It is an independent integration developed by hobby developers. All trademarks and logos and icons belong to their respective owners. Use this integration at your own risk. The developer is not responsible for any issues or damages that may arise from using this integration.
